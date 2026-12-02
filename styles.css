@@ -226,21 +226,6 @@ nav[aria-label="Main"] a[aria-current="page"] {
   color: var(--ink);
 }
 
-nav {
-  display: flex;
-  gap: 1.75rem;
-  font-size: 0.95rem;
-  color: var(--muted);
-}
-nav a {
-  padding-block: var(--space-2xs);
-  background: linear-gradient(var(--accent), var(--accent)) 0 100% / 0 1.5px no-repeat;
-  transition: background-size 0.25s ease, color 0.2s ease;
-}
-nav a:hover {
-  color: var(--ink);
-  background-size: 100% 1.5px;
-}
 
 /* The tiles take the four work colours while they show */
 .hcell:nth-child(1) .sq, .intro-cell:nth-child(1) .sq { fill: var(--color-reviews); }
@@ -496,10 +481,6 @@ nav a:hover {
 
 /* Apps page */
 
-nav a[aria-current="page"] {
-  color: var(--ink);
-  background-size: 100% 1.5px;
-}
 
 
 .app {
@@ -622,13 +603,10 @@ nav a[aria-current="page"] {
 
 @media (max-width: 760px) {
   .app {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
   }
   .app-art {
     max-width: 22rem;
-  }
-  nav {
-    gap: 1.25rem;
   }
 }
 
@@ -921,6 +899,9 @@ html.intro-leaving .intro-screen {
     padding: var(--space-md);
     border-radius: 22px;
   }
+  .tile--apps {
+    border-radius: 50%;
+  }
   .tile-name {
     font-size: var(--text-lg);
   }
@@ -936,4 +917,32 @@ html.intro-leaving .intro-screen {
 
 .app-meta.app-for {
   margin: var(--space-xs) 0 0;
+}
+
+/* Play: throwable tiles, and the footer's BDHQ rising into place */
+
+.tile {
+  touch-action: pan-y;
+  user-select: none;
+  -webkit-user-select: none;
+}
+.tile.is-loose {
+  z-index: var(--z-raised);
+  cursor: grabbing;
+}
+.footer-logo {
+  flex: 0 0 100%;
+  width: 100%;
+  height: auto;
+  margin-bottom: var(--space-lg);
+  color: var(--color-ink);
+}
+.footer-logo .hcell {
+  transition: translate 700ms var(--ease-out);
+}
+.footer-logo .hcell:nth-child(2) { transition-delay: 80ms; }
+.footer-logo .hcell:nth-child(3) { transition-delay: 160ms; }
+.footer-logo .hcell:nth-child(4) { transition-delay: 240ms; }
+.footer-logo.is-down .hcell {
+  translate: 0 115%;
 }
