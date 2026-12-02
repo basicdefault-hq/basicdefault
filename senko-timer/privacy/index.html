@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Senko Timer privacy · basicDEFAULT</title>
   <meta name="description" content="What Senko Timer collects, and what it doesn't.">
-  <meta name="theme-color" content="#F5E4D7">
+  <meta name="theme-color" content="#F8F5EA">
   <meta property="og:title" content="Senko Timer privacy · basicDEFAULT">
   <meta property="og:description" content="What Senko Timer collects, and what it doesn't.">
   <meta property="og:type" content="website">
@@ -17,9 +17,9 @@
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="icon" href="/favicon-48.png" type="image/png" sizes="48x48">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-  <link rel="preload" href="/fonts/CreatoDisplay-Regular.otf" as="font" type="font/otf" crossorigin>
-  <link rel="preload" href="/fonts/CreatoDisplay-Medium.otf" as="font" type="font/otf" crossorigin>
-  <link rel="stylesheet" href="/styles.css">
+  <link rel="preconnect" href="https://api.fontshare.com" crossorigin>
+  <link href="https://api.fontshare.com/v2/css?f[]=chillax@500,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../styles.css">
 </head>
 <body>
   <a class="skip" href="#policy">Skip to the policy</a>
@@ -35,7 +35,7 @@
 
   <main>
     <section class="hero hero-sub wrap">
-      <p class="eyebrow"><span class="dot" aria-hidden="true"></span><a href="/apps/#senko-timer">Senko Timer</a></p>
+      <nav class="crumb" aria-label="Breadcrumb"><a href="/apps/">Apps</a> <span aria-hidden="true">/</span> <a href="/apps/#senko-timer">Senko Timer</a></nav>
       <h1>Privacy<span class="accent">.</span></h1>
       <p class="lede">
         Your timers stay on your phone. There are no accounts, no ads and no
@@ -71,8 +71,8 @@
         <h2>Information stored on your device</h2>
         <p>
           The timers you save, their names, their steps and your settings are
-          stored only on your device. We can't see them. They may be included in
-          your device's own backups, which Apple handles under its privacy
+          stored only on your device. We can’t see them. They may be included in
+          your device’s own backups, which Apple handles under its privacy
           policy. Deleting the app deletes them.
         </p>
 
@@ -86,10 +86,10 @@
           and device model.
         </p>
         <p>
-          This data is not linked to you. It doesn't include your name, email,
+          This data is not linked to you. It doesn’t include your name, email,
           Apple ID, location or the contents of your timers. TelemetryDeck
-          receives an anonymised identifier that can't be traced back to you
-          and isn't used across other apps. We use the counts only in
+          receives an anonymised identifier that can’t be traced back to you
+          and isn’t used across other apps. We use the counts only in
           aggregate, to understand which features are used and to find
           problems.
         </p>
@@ -99,13 +99,13 @@
           The rock garden, part of Senko Plus, can show the weather where you
           are. To do that, the app asks for permission to use your approximate
           location and sends it to
-          <a href="https://www.apple.com/legal/privacy/">Apple's WeatherKit</a>
+          <a href="https://www.apple.com/legal/privacy/">Apple’s WeatherKit</a>
           service, which returns the current conditions. This happens at most
           about every 30 minutes, and only while the garden is showing.
         </p>
         <p>
-          Your location goes only to Apple for this. It isn't sent to us, to
-          TelemetryDeck or to anyone else, and it isn't stored by the app. The
+          Your location goes only to Apple for this. It isn’t sent to us, to
+          TelemetryDeck or to anyone else, and it isn’t stored by the app. The
           app only asks when you choose the garden or automatic weather in
           Settings. If you say no, the garden still works with clear weather.
         </p>
@@ -121,7 +121,7 @@
         <p>
           If you contact us through the
           <a href="/senko-timer/support/">support page</a>, we receive what you
-          write. Links from the app's Settings can also include the app
+          write. Links from the app’s Settings can also include the app
           version, build, iOS version, device model, fold posture and theme, so
           we can reproduce a problem. You can see these details before you send.
           We use your message only to respond to it and to improve the app.
@@ -129,7 +129,7 @@
 
         <h2>How we share information</h2>
         <p>
-          We don't sell, rent or share your information for advertising. We use
+          We don’t sell, rent or share your information for advertising. We use
           a small number of service providers to run the app, such as
           TelemetryDeck for usage counts, and Apple for weather, purchases and
           App Store distribution.
@@ -139,7 +139,7 @@
 
         <h2>How long we keep it</h2>
         <p>
-          Usage counts are kept in aggregate for as long as they're useful for
+          Usage counts are kept in aggregate for as long as they’re useful for
           improving the app. Feedback is kept for as long as we need it to deal
           with your message.
         </p>
@@ -147,7 +147,7 @@
         <h2>Your choices</h2>
         <ul>
           <li>Turn off usage counts at any time in <strong>Settings › Share anonymous usage</strong>. The app works the same either way.</li>
-          <li>Turn off location for Senko Timer at any time in your iPhone's <strong>Settings › Privacy &amp; Security › Location Services</strong>.</li>
+          <li>Turn off location for Senko Timer at any time in your iPhone’s <strong>Settings › Privacy &amp; Security › Location Services</strong>.</li>
           <li>Delete the app to remove everything it stored on your device.</li>
         </ul>
 
@@ -155,23 +155,23 @@
         <p>
           Depending on where you live, including the EU, the UK and California,
           you may have the right to access, correct or delete personal
-          information about you, or to object to how it's used. Because we
-          don't collect information that identifies you, there is usually
+          information about you, or to object to how it’s used. Because we
+          don’t collect information that identifies you, there is usually
           nothing for us to look up. If you have a request, reach us through
           the <a href="/senko-timer/support/">support page</a>.
         </p>
 
         <h2>Children</h2>
         <p>
-          The app isn't directed at children under 13, and we don't knowingly
+          The app isn’t directed at children under 13, and we don’t knowingly
           collect personal information from them.
         </p>
 
         <h2>Changes to this policy</h2>
         <p>
-          If we change this policy, we'll post the new version on this page and
+          If we change this policy, we’ll post the new version on this page and
           update the date below. Significant changes will also be noted in the
-          app's release notes.
+          app’s release notes.
         </p>
 
         <h2>Contact</h2>

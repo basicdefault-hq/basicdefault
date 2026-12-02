@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>basicDEFAULT</title>
   <meta name="description" content="A home for the things Jeff makes: videos, apps and other experiments.">
-  <meta name="theme-color" content="#F5E4D7">
+  <meta name="theme-color" content="#F8F5EA">
   <meta property="og:title" content="basicDEFAULT">
   <meta property="og:description" content="A home for the things Jeff makes: videos, apps and other experiments.">
   <meta property="og:type" content="website">
@@ -17,8 +17,8 @@
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="icon" href="/favicon-48.png" type="image/png" sizes="48x48">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-  <link rel="preload" href="fonts/CreatoDisplay-Regular.otf" as="font" type="font/otf" crossorigin>
-  <link rel="preload" href="fonts/CreatoDisplay-Medium.otf" as="font" type="font/otf" crossorigin>
+  <link rel="preconnect" href="https://api.fontshare.com" crossorigin>
+  <link href="https://api.fontshare.com/v2/css?f[]=chillax@500,600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
   <script>try{if(!sessionStorage.getItem("bdhq-intro")&&!matchMedia("(prefers-reduced-motion: reduce)").matches)document.documentElement.classList.add("intro")}catch(e){}</script>
 </head>
@@ -28,7 +28,7 @@
   </div>
   <a class="skip" href="#work">Skip to work</a>
 
-  <header class="site-header wrap">
+  <header class="site-header container">
     <a class="wordmark" href="/" aria-label="BDHQ, basicDEFAULT home"><svg class="logo-row" viewBox="51 51 203 47" aria-hidden="true"><g fill="currentColor"><g class="hcell"><g class="sq"><rect x="52" y="52" width="44" height="44" rx="12"/></g><g class="lt" fill-rule="evenodd"><path d="M64 52H84A12 12 0 0 1 96 64V66.17A2 2 0 0 1 95.41 67.59L90.41 72.59A2 2 0 0 0 90.41 75.41L95.41 80.41A2 2 0 0 1 96 81.83V84A12 12 0 0 1 84 96H64A12 12 0 0 1 52 84V64A12 12 0 0 1 64 52ZM67 62.5H75.7A3 3 0 0 1 77.82 67.62L75.82 69.62A3 3 0 0 1 73.7 70.5H67A3 3 0 0 1 64 67.5V65.5A3 3 0 0 1 67 62.5ZM67 77.5H73.7A3 3 0 0 1 75.82 78.38L77.82 80.38A3 3 0 0 1 75.7 85.5H67A3 3 0 0 1 64 82.5V80.5A3 3 0 0 1 67 77.5Z"/></g></g><g class="hcell"><g class="sq"><rect x="104" y="52" width="44" height="44" rx="12"/></g><g class="lt" fill-rule="evenodd"><path d="M116 52H126A22 22 0 0 1 126 96H116A12 12 0 0 1 104 84V64A12 12 0 0 1 116 52ZM118 66H124A8 8 0 0 1 124 82H118Z"/></g></g><g class="hcell"><g class="sq"><rect x="156" y="52" width="44" height="44" rx="12"/></g><g class="lt" fill-rule="evenodd"><path transform="translate(104 -52)" d="M64 104H68V118H80V104H84A12 12 0 0 1 96 116V136A12 12 0 0 1 84 148H80V134H68V148H64A12 12 0 0 1 52 136V116A12 12 0 0 1 64 104Z"/></g></g><g class="hcell"><g class="sq"><circle class="logo-dot" cx="230" cy="74" r="21"/></g><g class="lt" fill-rule="evenodd"><path transform="translate(104 -52)" d="M146.84 133.05A22 22 0 1 0 133.05 146.84A10 10 0 0 1 146.84 133.05ZM117 126A9 9 0 1 0 135 126A9 9 0 1 0 117 126Z"/><circle class="logo-dot" cx="245.5" cy="89.5" r="7"/></g></g></g></svg></a>
     <nav aria-label="Main">
       <a href="#work">Work</a>
@@ -38,83 +38,80 @@
   </header>
 
   <main>
-    <section class="hero wrap">
-      <p class="eyebrow"><span class="dot" aria-hidden="true"></span>BDHQ &middot; basicDEFAULT HQ</p>
-      <h1>A home for the things I&nbsp;make<span class="accent">.</span></h1>
-      <p class="lede">
-        I'm Jeff. Every product is a set of decisions that helps someone and
-        costs someone else. This is where I look at them closely: tech reviews,
-        lifestyle and travel content, a series where I learn trading out loud,
-        and apps I build for my friends.
-      </p>
+    <section class="hero container" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <h1 id="hero-title">Every product is a set of decisions.</h1>
+        <p class="lead">I&rsquo;m Jeff. Here&rsquo;s where I look at them closely.</p>
+        <div class="actions">
+          <a class="btn btn--primary" href="https://apps.apple.com/us/app/senko-timer/id6840173814">Get Senko Timer</a>
+          <a class="btn" href="#work">See what I make</a>
+        </div>
+      </div>
+      <nav class="map" aria-label="What I make">
+        <a class="tile tile--reviews" href="#reviews"><span class="tile-name">Reviews</span><span class="tile-status">Coming soon</span></a>
+        <a class="tile tile--lifestyle" href="#lifestyle"><span class="tile-name">chows.<wbr>lifestyle</span><span class="tile-status">Coming soon</span></a>
+        <a class="tile tile--trading" href="#trading"><span class="tile-name">Bull &amp; Bear Explains</span><span class="tile-status">Coming soon</span></a>
+        <a class="tile tile--apps" href="/apps/"><span class="tile-name">Apps</span><span class="tile-status">Out now</span></a>
+      </nav>
     </section>
 
-    <section id="work" class="wrap section" aria-labelledby="work-title">
-      <div class="section-head">
-        <h2 id="work-title">Work</h2>
-        <p>What I'm making right now.</p>
-      </div>
-
-      <!-- Each card is one kind of work, all equal. To link a card, wrap its <h3> text in <a href="...">
-           and add the card-link class to the <li>; the whole card becomes clickable. -->
-      <ul class="work">
-        <li class="card">
-          <div class="card-top">
-            <span class="card-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="7" y="3" width="10" height="18" rx="2.5"/><path d="M11 17.5h2"/></svg></span>
-            <span class="chip">Coming soon</span>
-          </div>
+    <section id="work" class="work container" aria-labelledby="work-title">
+      <h2 id="work-title">Four things on the go</h2>
+      <!-- One row per kind of work. When a channel goes live, link its name and change the status. -->
+      <div class="rows">
+        <article id="reviews" class="row row--reviews">
+          <span class="swatch" aria-hidden="true"></span>
           <h3>Reviews</h3>
           <p>My interest in tech products. Reviewed the way a builder would: who each one is for, what changed and why, and who wins or pays for every decision.</p>
-        </li>
-        <li class="card">
-          <div class="card-top">
-            <span class="card-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="13" rx="3"/><circle cx="12" cy="13.5" r="3.5"/><path d="M8.5 7l1.5-3h4l1.5 3"/></svg></span>
-            <span class="chip">Coming soon</span>
-          </div>
+          <p class="row-status">Coming soon</p>
+        </article>
+        <article id="lifestyle" class="row row--lifestyle">
+          <span class="swatch" aria-hidden="true"></span>
           <h3>chows.lifestyle</h3>
-          <p>My interest in UGC. Short, honest content for lifestyle, tech and travel products I'd use myself.</p>
-        </li>
-        <li class="card">
-          <div class="card-top">
-            <span class="card-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 3v4M7 15v6M17 5v3M17 16v3"/><rect x="5" y="7" width="4" height="8" rx="1"/><rect x="15" y="8" width="4" height="8" rx="1"/></svg></span>
-            <span class="chip">Coming soon</span>
-          </div>
+          <p>My interest in UGC. Short, honest content for lifestyle, tech and travel products I&rsquo;d use myself.</p>
+          <p class="row-status">Coming soon</p>
+        </article>
+        <article id="trading" class="row row--trading">
+          <span class="swatch" aria-hidden="true"></span>
           <h3>Bull &amp; Bear Explains</h3>
-          <p>I want to understand trading, and the best way I know to learn something is to explain it. So I'm making the series I'd want to watch.</p>
-        </li>
-        <li class="card card-link">
-          <div class="card-top">
-            <span class="card-icon accent" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="4" y="4" width="7" height="7" rx="2"/><rect x="13" y="4" width="7" height="7" rx="2"/><rect x="4" y="13" width="7" height="7" rx="2"/><circle cx="16.5" cy="16.5" r="3.5"/></svg></span>
-            <span class="chip live">Out now</span>
-          </div>
+          <p>I want to understand trading, and the best way I know to learn something is to explain it. So I&rsquo;m making the series I&rsquo;d want to watch.</p>
+          <p class="row-status">Coming soon</p>
+        </article>
+        <article id="apps-row" class="row row--apps">
+          <span class="swatch" aria-hidden="true"></span>
           <h3><a href="/apps/">Apps</a></h3>
           <p>Apps for fun. Little things I wanted to exist, made for me and my friends, starting with Senko Timer.</p>
-          <p class="card-where">See the apps <span aria-hidden="true">&rarr;</span></p>
-        </li>
-      </ul>
+          <p class="row-status">Out now</p>
+        </article>
+      </div>
     </section>
 
-    <section id="about" class="wrap section about" aria-labelledby="about-title">
-      <div class="section-head">
-        <h2 id="about-title">About</h2>
+    <section class="now" aria-labelledby="now-title">
+      <div class="now-sheet">
+        <div class="now-inner container">
+          <img class="now-icon" src="/apps/senko-timer-icon.png" width="512" height="512" alt="">
+          <div class="now-copy">
+            <h2 id="now-title">Senko Timer is out</h2>
+            <p>A calm timer you&rsquo;ll come back to, made for every fold.</p>
+          </div>
+          <a class="btn btn--primary" href="https://apps.apple.com/us/app/senko-timer/id6840173814">Get it on the App Store</a>
+        </div>
       </div>
-      <div class="prose">
-        <p>
-          By day I'm a product manager in software. That shapes how I look at
-          everything else.
-        </p>
-        <p>
-          This site is the default place for what comes out of that curiosity.
-          Some of it is polished, some of it is still being figured out. All of
-          it is made with care.
-        </p>
-      </div>
+    </section>
+
+    <section id="about" class="about container" aria-labelledby="about-title">
+      <h2 id="about-title" class="visually-hidden">About</h2>
+      <p class="about-big">By day I&rsquo;m a product manager in software. That shapes how I look at everything else.</p>
+      <p class="about-small">This site is the default place for what comes out of that curiosity. Some of it is polished, some of it is still being figured out. All of it is made with care.</p>
     </section>
   </main>
 
-  <footer class="wrap site-footer">
-    <span class="wordmark small">basic<b>DEFAULT</b> HQ</span>
-    <span class="footer-links"><a href="mailto:hello@basicdefault.com">hello@basicdefault.com</a><span>&copy; 2026. Made with care.</span></span>
+  <footer class="site-footer container">
+    <p class="footer-mark">basic<b>DEFAULT</b> HQ</p>
+    <div class="footer-links">
+      <a href="mailto:hello@basicdefault.com">hello@basicdefault.com</a>
+      <span>&copy; 2026. Made with care.</span>
+    </div>
   </footer>
   <script>
   (function () {

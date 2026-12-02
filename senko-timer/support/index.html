@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Senko Timer support · basicDEFAULT</title>
   <meta name="description" content="Report a bug, ask for a feature or send feedback about Senko Timer.">
-  <meta name="theme-color" content="#F5E4D7">
+  <meta name="theme-color" content="#F8F5EA">
   <meta property="og:title" content="Senko Timer support · basicDEFAULT">
   <meta property="og:description" content="Report a bug, ask for a feature or send feedback about Senko Timer.">
   <meta property="og:type" content="website">
@@ -17,9 +17,9 @@
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="icon" href="/favicon-48.png" type="image/png" sizes="48x48">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-  <link rel="preload" href="/fonts/CreatoDisplay-Regular.otf" as="font" type="font/otf" crossorigin>
-  <link rel="preload" href="/fonts/CreatoDisplay-Medium.otf" as="font" type="font/otf" crossorigin>
-  <link rel="stylesheet" href="/styles.css">
+  <link rel="preconnect" href="https://api.fontshare.com" crossorigin>
+  <link href="https://api.fontshare.com/v2/css?f[]=chillax@500,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../styles.css">
 </head>
 <body>
   <a class="skip" href="#feedback">Skip to the form</a>
@@ -35,10 +35,10 @@
 
   <main>
     <section class="hero hero-sub wrap">
-      <p class="eyebrow"><span class="dot" aria-hidden="true"></span><a href="/apps/#senko-timer">Senko Timer</a></p>
+      <nav class="crumb" aria-label="Breadcrumb"><a href="/apps/">Apps</a> <span aria-hidden="true">/</span> <a href="/apps/#senko-timer">Senko Timer</a></nav>
       <h1>Support<span class="accent">.</span></h1>
       <p class="lede">
-        Found a bug, wished for something, or just want to say how it's going?
+        Found a bug, wished for something, or just want to say how it’s going?
         Tell me here. I read every note.
       </p>
       <p class="lede">
@@ -170,7 +170,7 @@
           "?subject=" + encodeURIComponent("Senko Timer: " + subjects[kind]) +
           "&body=" + encodeURIComponent(body);
         document.getElementById("form-message").textContent =
-          "Your email app should open with your note. If it doesn't, write to " + to + ".";
+          "Your email app should open with your note. If it doesn’t, write to " + to + ".";
       });
     })();
   </script>
