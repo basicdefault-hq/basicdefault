@@ -10,6 +10,10 @@
   <meta property="og:description" content="A home for the things Jeff makes: videos, apps and other experiments.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://basicdefault.com/">
+  <meta property="og:image" content="https://basicdefault.com/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="icon" href="/favicon-48.png" type="image/png" sizes="48x48">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
@@ -35,11 +39,13 @@
 
   <main>
     <section class="hero wrap">
-      <p class="eyebrow"><span class="dot" aria-hidden="true"></span>Videos, apps and other things</p>
+      <p class="eyebrow"><span class="dot" aria-hidden="true"></span>BDHQ &middot; basicDEFAULT HQ</p>
       <h1>A home for the things I&nbsp;make<span class="accent">.</span></h1>
       <p class="lede">
-        I'm Jeff. basicDEFAULT is where my creative work lives: tech reviews, lifestyle and travel content, a series where I learn
-        trading out loud, and apps I build for my friends.
+        I'm Jeff. Every product is a set of decisions that helps someone and
+        costs someone else. This is where I look at them closely: tech reviews,
+        lifestyle and travel content, a series where I learn trading out loud,
+        and apps I build for my friends.
       </p>
     </section>
 
@@ -49,45 +55,43 @@
         <p>What I'm making right now.</p>
       </div>
 
-      <!-- To add a link once something is live, wrap the <h3> text in <a href="..."> -->
-      <ol class="work">
-        <li class="item">
-          <span class="num">01</span>
-          <div class="body">
-            <h3>Reviews</h3>
-            <p>My interest in tech products. Reviewed the way a builder would: who each one is for, what changed and why, and who wins or pays for every decision.</p>
+      <!-- Each card is one kind of work, all equal. To link a card, wrap its <h3> text in <a href="...">
+           and add the card-link class to the <li>; the whole card becomes clickable. -->
+      <ul class="work">
+        <li class="card">
+          <div class="card-top">
+            <span class="card-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="7" y="3" width="10" height="18" rx="2.5"/><path d="M11 17.5h2"/></svg></span>
+            <span class="chip">Coming soon</span>
           </div>
-          <span class="kind">Video</span>
-          <span class="status">First review coming soon</span>
+          <h3>Reviews</h3>
+          <p>My interest in tech products. Reviewed the way a builder would: who each one is for, what changed and why, and who wins or pays for every decision.</p>
         </li>
-        <li class="item">
-          <span class="num">02</span>
-          <div class="body">
-            <h3>chows.lifestyle</h3>
-            <p>My interest in UGC. Short, honest content for lifestyle, tech and travel products I'd use myself.</p>
+        <li class="card">
+          <div class="card-top">
+            <span class="card-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="13" rx="3"/><circle cx="12" cy="13.5" r="3.5"/><path d="M8.5 7l1.5-3h4l1.5 3"/></svg></span>
+            <span class="chip">Coming soon</span>
           </div>
-          <span class="kind">UGC</span>
-          <span class="status">Lifestyle, tech, travel</span>
+          <h3>chows.lifestyle</h3>
+          <p>My interest in UGC. Short, honest content for lifestyle, tech and travel products I'd use myself.</p>
         </li>
-        <li class="item">
-          <span class="num">03</span>
-          <div class="body">
-            <h3>Bull &amp; Bear Explains</h3>
-            <p>I want to understand trading, and the best way I know to learn something is to explain it. So I'm making the series I'd want to watch.</p>
+        <li class="card">
+          <div class="card-top">
+            <span class="card-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 3v4M7 15v6M17 5v3M17 16v3"/><rect x="5" y="7" width="4" height="8" rx="1"/><rect x="15" y="8" width="4" height="8" rx="1"/></svg></span>
+            <span class="chip">Coming soon</span>
           </div>
-          <span class="kind">Video</span>
-          <span class="status">Learning in public</span>
+          <h3>Bull &amp; Bear Explains</h3>
+          <p>I want to understand trading, and the best way I know to learn something is to explain it. So I'm making the series I'd want to watch.</p>
         </li>
-        <li class="item">
-          <span class="num">04</span>
-          <div class="body">
-            <h3><a href="/apps/">Apps</a></h3>
-            <p>Apps for fun. Little things I wanted to exist, made for me and my friends, starting with Senko Timer.</p>
+        <li class="card card-link">
+          <div class="card-top">
+            <span class="card-icon accent" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="4" y="4" width="7" height="7" rx="2"/><rect x="13" y="4" width="7" height="7" rx="2"/><rect x="4" y="13" width="7" height="7" rx="2"/><circle cx="16.5" cy="16.5" r="3.5"/></svg></span>
+            <span class="chip live">Out now</span>
           </div>
-          <span class="kind">Apps</span>
-          <span class="status">Senko Timer, out now</span>
+          <h3><a href="/apps/">Apps</a></h3>
+          <p>Apps for fun. Little things I wanted to exist, made for me and my friends, starting with Senko Timer.</p>
+          <p class="card-where">See the apps <span aria-hidden="true">&rarr;</span></p>
         </li>
-      </ol>
+      </ul>
     </section>
 
     <section id="about" class="wrap section about" aria-labelledby="about-title">
@@ -97,8 +101,7 @@
       <div class="prose">
         <p>
           By day I'm a product manager in software. That shapes how I look at
-          everything else: every product is a set of decisions, and each one
-          helps someone and costs someone else.
+          everything else.
         </p>
         <p>
           This site is the default place for what comes out of that curiosity.
@@ -110,8 +113,8 @@
   </main>
 
   <footer class="wrap site-footer">
-    <span class="wordmark small">basic<b>DEFAULT</b></span>
-    <span>&copy; 2026. Made with care.</span>
+    <span class="wordmark small">basic<b>DEFAULT</b> HQ</span>
+    <span class="footer-links"><a href="mailto:hello@basicdefault.com">hello@basicdefault.com</a><span>&copy; 2026. Made with care.</span></span>
   </footer>
   <script>
   (function () {

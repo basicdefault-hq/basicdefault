@@ -177,6 +177,7 @@ a:focus-visible {
   letter-spacing: 0;
 }
 .wordmark.small {
+  white-space: nowrap;
   font-size: 1rem;
   color: var(--ink);
 }
@@ -271,82 +272,108 @@ h2 {
   color: var(--muted);
 }
 
-/* Work list */
+/* Work: four equal cards, 2 x 2 like the logo */
 
 .work {
-  position: relative;
-  z-index: 0;
   list-style: none;
   margin: 0;
   padding: 0;
-}
-
-.item {
   display: grid;
-  grid-template-columns: 3rem minmax(0, 1fr) 5rem 15rem;
-  gap: 1.5rem;
-  align-items: baseline;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+.card {
   position: relative;
-  padding-block: 1.75rem;
-  border-top: 1px solid var(--line);
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+  min-height: 15rem;
+  padding: 1.5rem;
+  border-radius: 1.25rem;
+  background: var(--panel);
+  transition: transform 0.2s ease, background-color 0.2s ease;
 }
-.item:first-child {
-  border-top: 0;
+
+.card-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 0.75rem;
 }
-.item::before {
-  content: "";
-  position: absolute;
-  inset: 0.35rem -0.9rem;
-  z-index: -1;
+
+.card-icon {
+  display: grid;
+  place-items: center;
+  width: 2.5rem;
+  height: 2.5rem;
   border-radius: 0.75rem;
+  background: var(--ink);
+  color: var(--paper);
+}
+.card-icon.accent {
+  background: var(--accent);
+}
+.card-icon svg {
+  width: 1.35rem;
+  height: 1.35rem;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.6;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.chip {
+  padding: 0.25rem 0.75rem;
+  border-radius: 999px;
   background: var(--wash);
-  opacity: 0;
-  transition: opacity 0.25s ease;
+  font-size: 0.8rem;
+  color: var(--ink);
 }
-.item:hover::before {
-  opacity: 1;
-}
-
-.num {
-  font-size: 0.85rem;
-  font-variant-numeric: tabular-nums;
-  color: var(--accent-text);
+.chip.live {
+  background: var(--ink);
+  color: var(--paper);
 }
 
-.item h3 {
+.card h3 {
   margin: 0;
-  font-size: clamp(1.4rem, 2.6vw, 1.9rem);
+  font-size: clamp(1.35rem, 2.2vw, 1.6rem);
   font-weight: 500;
   line-height: 1.15;
   letter-spacing: -0.02em;
 }
-.item h3 a {
-  background: linear-gradient(var(--accent), var(--accent)) 0 100% / 0 2px no-repeat;
-  transition: background-size 0.25s ease;
-}
-.item h3 a:hover {
-  background-size: 100% 2px;
-}
-.item h3 a::after {
-  content: " \2197";
-  color: var(--accent-text);
-  font-size: 0.75em;
-}
 
-.item .body p {
-  margin: 0.5rem 0 0;
-  max-width: 32rem;
+.card p {
+  margin: 0;
   color: var(--muted);
   text-wrap: pretty;
 }
 
-.kind,
-.status {
-  font-size: 0.9rem;
-  color: var(--muted);
+.card .card-where {
+  margin-top: auto;
+  padding-top: 0.75rem;
+  font-size: 0.95rem;
+  color: var(--ink);
 }
-.status {
-  text-align: right;
+
+/* A linked card is clickable all over */
+.card h3 a::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+}
+.card-link:hover {
+  transform: translateY(-2px);
+  background: var(--wash);
+}
+.card-link:focus-within {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+}
+.card h3 a:focus-visible {
+  outline: none;
 }
 
 /* About */
@@ -765,6 +792,17 @@ html.intro-leaving .intro-screen {
 
 /* Footer */
 
+.footer-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 1.25rem;
+  align-items: baseline;
+}
+.footer-links a {
+  color: var(--ink);
+  background: linear-gradient(var(--accent), var(--accent)) 0 100% / 100% 1px no-repeat;
+}
+
 .site-footer {
   display: flex;
   align-items: baseline;
@@ -788,21 +826,16 @@ html.intro-leaving .intro-screen {
 /* Small screens */
 
 @media (max-width: 760px) {
-  .item {
-    grid-template-columns: 2rem minmax(0, 1fr);
-    gap: 0.35rem 1rem;
-    padding-block: 1.5rem;
+  .work {
+    grid-template-columns: 1fr;
   }
-  .kind,
-  .status {
-    grid-column: 2;
-    text-align: left;
+  .site-footer {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.75rem;
   }
-  .kind {
-    display: none;
-  }
-  .status {
-    margin-top: 0.5rem;
+  .card {
+    min-height: 0;
   }
   .about {
     grid-template-columns: 1fr;
