@@ -20,5 +20,5 @@ Four tiles that flip into the letters B, D, H and Q. Each tile is one kind of wo
 ## Rules
 
 - **Size:** letters at 64px and up, tiles below that. The horizontal row needs at least 32px of height for the letters to read.
-- **Colours:** ink `#0A0907` and cream `#F2EEE6` for the letters. Tiles: orange `#F25820` (Reviews), pink `#FA86B6` (chows.lifestyle), green `#77DE60` (Bull & Bear Explains), yellow `#FDD506` (Apps). The Q's dot is orange. Avatars sit on electric blue `#314DF5`.
+- **Colours:** ink `#0A0907` and cream `#F2EEE6` for the letters. Tiles: pink `#FA86B6` (Reviews), lilac `#C6AEF6` (chows.lifestyle), cream `#F2EEE6` (Bull & Bear Explains, or ink on light backgrounds), orange `#F25820` (Apps). The Q's dot is orange. Avatars sit on electric blue `#314DF5`.
 - **Space:** keep clear space around the mark of at least half a tile.
