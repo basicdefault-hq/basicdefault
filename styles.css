@@ -1,6 +1,7 @@
 /* Hallmark · shape: Map Hero (swapped from the draw's Marquee Hero: a personal site, not one app) · genre: playful · theme: Hum (deal 1/3, seed personal-home-base-product-12b2·152d4a7d·2026-12-02·r0) · redesign: full · draw: bb1cef
  * hero: Banner, split · nav: logo and three links (swapped from search-led: nothing to search) · footer: statement · imagery: the product (Senko Timer's icon) · signature: the logo's four tiles as the map of the work, one accent each, flipping into BDHQ
  * axes: light/rounded-sans/chromatic-yellow · posture: full-palette · contrast: pass · fold: pass · v2.0.0 */
+/* Hallmark · the Hum layout now wears the bold look at the end of this file, at the owner's request */
 /* Hallmark · pre-emit critique: P2 H2 E2 S2 R1 V2 · weakest: R, the work rows repeat the map, so the rows carry the descriptions and the tiles only names; the four accents each own one kind of work and never blend */
 @import url("./tokens.css");
 @import url("./base.css");
@@ -946,3 +947,147 @@ html.intro-leaving .intro-screen {
 .footer-logo.is-down .hcell {
   translate: 0 115%;
 }
+
+/* The bold look, from Bare Minimum: it sits on top of the layout above.
+ * One saturated world for the hero, toy-bright solid tiles with hard shadows,
+ * one wide black grotesque in capitals, cream on near-black below. */
+:root {
+  color-scheme: dark;
+  --color-solid-ink: oklch(14% 0.004 85);
+  --color-solid-ink-2: oklch(28% 0.004 85);
+  --color-solid-shadow: oklch(10% 0.004 85 / 0.35);
+  --color-paper: oklch(14% 0.004 85);
+  --color-paper-2: oklch(19% 0.004 85);
+  --color-paper-3: oklch(24% 0.004 85);
+  --color-ink: oklch(95% 0.008 85);
+  --color-ink-2: oklch(86% 0.008 85);
+  --color-muted: oklch(72% 0.01 85);
+  --color-rule: oklch(28% 0.004 85);
+  --color-card: oklch(95% 0.012 85);
+  --color-edge: oklch(10% 0.004 85);
+  --color-fringe: oklch(95% 0.012 85);
+  --color-world: oklch(52% 0.25 268);
+  --color-world-ink: oklch(97% 0.01 85);
+  --color-reviews: oklch(66% 0.2 38);
+  --color-reviews-deep: oklch(10% 0.004 85);
+  --color-reviews-ink: oklch(14% 0.004 85);
+  --color-lifestyle: oklch(76% 0.15 355);
+  --color-lifestyle-deep: oklch(10% 0.004 85);
+  --color-trading: oklch(81% 0.19 140);
+  --color-trading-deep: oklch(10% 0.004 85);
+  --color-apps: oklch(88% 0.18 95);
+  --color-apps-deep: oklch(10% 0.004 85);
+  --color-dot: oklch(66% 0.2 38);
+  --color-accent: oklch(95% 0.012 85);
+  --color-accent-deep: oklch(10% 0.004 85);
+  --color-accent-ink: oklch(14% 0.004 85);
+  --color-accent-2: oklch(80% 0.11 250);
+  --color-focus: oklch(88% 0.18 95);
+  --font-display: "Archivo", "Arial Black", sans-serif;
+  --font-body: "Inter", system-ui, sans-serif;
+  --tracking-display: -0.02em;
+  --display-weight: 900;
+  --grain: none;
+  --fibre: none;
+}
+
+body {
+  background: var(--color-paper);
+  font-weight: 450;
+}
+
+h1, h2, .tile-name, .btn, .button {
+  font-family: var(--font-display);
+  font-stretch: 112%;
+  text-transform: uppercase;
+  letter-spacing: var(--tracking-display);
+}
+h1, h2 { font-weight: 900; line-height: 0.95; }
+.about-big { font-family: var(--font-display); font-weight: 800; font-stretch: 105%; text-transform: none; line-height: 1.05; }
+h3, .row h3 { font-family: var(--font-display); font-weight: 800; font-stretch: 105%; letter-spacing: -0.01em; }
+
+/* The saturated world: header and hero share one flood of colour */
+.site-header,
+.hero {
+  background: var(--color-world);
+  color: var(--color-world-ink);
+  box-shadow: 0 0 0 100vmax var(--color-world);
+  clip-path: inset(0 -100vmax);
+}
+.site-header .logo-row { color: var(--color-world-ink); }
+nav[aria-label="Main"] a { color: var(--color-world-ink); }
+nav[aria-label="Main"] a:hover { background: color-mix(in oklab, var(--color-world-ink) 16%, transparent); color: var(--color-world-ink); }
+nav[aria-label="Main"] a[aria-current="page"] { background: var(--color-world-ink); color: var(--color-world); }
+.hero .lead { color: color-mix(in oklab, var(--color-world-ink) 88%, var(--color-world)); }
+.hero h1 { max-width: 12ch; font-size: clamp(2.5rem, 3.6vw + 1rem, 4.75rem); overflow-wrap: normal; hyphens: none; }
+
+/* Cream pill keys, like Bare Minimum's "Did it" */
+.btn, .button {
+  border-radius: var(--radius-pill);
+  min-height: 60px;
+  padding: 0 var(--space-xl);
+  font-weight: 900;
+  font-stretch: 108%;
+  font-size: var(--text-md);
+}
+.hero .btn:not(.btn--primary) {
+  color: var(--color-world-ink);
+  box-shadow: inset 0 0 0 2px var(--color-world-ink);
+}
+
+/* Toy-bright solid tiles with a hard black shadow */
+.tile {
+  border-radius: 32px;
+  box-shadow: var(--edge) var(--edge) 0 0 var(--tile-deep);
+}
+.tile:hover { --edge: 10px; translate: -3px -3px; }
+.tile:active { --edge: 2px; translate: 4px 4px; }
+.tile-name { font-weight: 900; font-size: clamp(1.1rem, 1vw + 0.8rem, 1.6rem); line-height: 1; }
+.tile-status { font-weight: 600; }
+.tile { --tile-ink: var(--color-solid-ink); }
+.tile--apps { border-radius: 50%; }
+.swatch { box-shadow: 4px 4px 0 0 var(--color-edge); border-radius: 18px; }
+
+/* Senko band: a second flood instead of torn paper */
+.now { filter: none; }
+.now::before { display: none; }
+.now-sheet {
+  clip-path: none;
+  background: var(--color-apps);
+  color: var(--color-accent-ink);
+}
+.now p { color: var(--color-solid-ink-2); }
+.now .btn--primary {
+  background: var(--color-accent-ink);
+  color: var(--color-apps);
+  box-shadow: 6px 6px 0 0 var(--color-solid-shadow);
+}
+
+.row h3 a { color: var(--color-apps); }
+.footer-links a, .crumb a { color: var(--color-accent-2); }
+
+.row--apps .swatch { border-radius: 50%; }
+.footer-mark, .wordmark.small { font-size: clamp(1.25rem, 5.5vw, 2.441rem); font-family: var(--font-display); font-stretch: 112%; font-weight: 450; letter-spacing: var(--tracking-display); }
+.footer-mark b, .wordmark.small b { font-weight: 900; }
+
+/* Apps and Senko pages: their opening shares the flood too */
+.hero-sub .lede,
+.hero-sub .lede a,
+.hero-sub .crumb,
+.hero-sub .crumb a,
+.hero-sub .doc-nav,
+.hero-sub .doc-nav a,
+.hero-sub .updated { color: var(--color-world-ink); }
+.hero-sub h1 { max-width: 16ch; }
+.hero-sub .doc-nav a,
+.hero-sub .lede a { background-image: linear-gradient(var(--color-world-ink), var(--color-world-ink)); }
+.app-name { font-family: var(--font-display); font-weight: 900; font-stretch: 112%; text-transform: uppercase; letter-spacing: var(--tracking-display); line-height: 0.95; }
+.section { border-top: 0; }
+.doc h2 { font-size: var(--text-title); font-weight: 800; font-stretch: 105%; text-transform: none; letter-spacing: -0.01em; line-height: 1.2; }
+.form textarea,
+.form .choice span { border-color: var(--color-muted); }
+
+/* The welcome screen is the same blue, so it melts into the hero */
+html.intro .intro-screen { background: var(--color-world); }
+html.intro-leaving .intro-screen { background: transparent; }
+.intro-logo { color: var(--color-world-ink); }

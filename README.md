@@ -14,7 +14,7 @@ Then open http://localhost:4173.
 
 ## Editing
 
-- **Work list:** each entry is an `<li class="item">` in `index.html`. To link one once it is live, wrap the `<h3>` text in `<a href="...">`; the arrow and underline appear on their own.
-- **Colours:** tokens at the top of `styles.css`, shared by every page. Light only: cream `#F5E4D7`, deep green `#3E4D44` and a sage accent `#839788`, with blush `#E5D1D0` for hovers and tags.
+- **Work:** each kind of work is a tile in the hero and a row below it in `index.html`. When one goes live, change both statuses and link the row's name.
+- **Colours:** shared tokens start in `tokens.css`; the bold look at the end of `styles.css` sets the final values.
 - **Logo:** the BDHQ files and usage rules are in `brand/`.
-- **Type:** Creato Display (SIL OFL, licence in `fonts/OFL.txt`).
+- **Type:** Archivo (wide, black, capitals) for headings and Inter for text, both from Google Fonts.
