@@ -410,6 +410,8 @@ nav[aria-label="Main"] a[aria-current="page"] {
   width: 112px;
   height: 112px;
   border-radius: 25px;
+  /* the icon is orange too, so it needs an edge on the orange band */
+  box-shadow: 0 5px 0 0 #0A0907;
 }
 .now h2 {
   font-size: var(--text-display-s);
