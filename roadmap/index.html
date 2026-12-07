@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Roadmap · basicDEFAULT</title>
+  <meta name="description" content="What’s coming to every basicDEFAULT app, what just shipped, and where to ask for more.">
+  <meta name="theme-color" content="#314DF5">
+  <meta property="og:title" content="Roadmap · basicDEFAULT">
+  <meta property="og:description" content="What’s coming to every basicDEFAULT app, what just shipped, and where to ask for more.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://basicdefault.com/roadmap/">
+  <meta property="og:image" content="https://basicdefault.com/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="/favicon-48.png" type="image/png" sizes="48x48">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..900&family=Inter:wght@400..600&display=swap">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <a class="skip" href="#roadmap">Skip to the roadmap</a>
+
+  <header class="site-header wrap">
+    <a class="wordmark" href="/" aria-label="BDHQ, basicDEFAULT home"><svg class="logo-row" viewBox="51 51 203 47" aria-hidden="true"><g fill="currentColor"><g class="hcell"><g class="sq"><rect x="52" y="52" width="44" height="44" rx="12"/></g><g class="lt" fill-rule="evenodd"><path d="M64 52H84A12 12 0 0 1 96 64V66.17A2 2 0 0 1 95.41 67.59L90.41 72.59A2 2 0 0 0 90.41 75.41L95.41 80.41A2 2 0 0 1 96 81.83V84A12 12 0 0 1 84 96H64A12 12 0 0 1 52 84V64A12 12 0 0 1 64 52ZM67 62.5H75.7A3 3 0 0 1 77.82 67.62L75.82 69.62A3 3 0 0 1 73.7 70.5H67A3 3 0 0 1 64 67.5V65.5A3 3 0 0 1 67 62.5ZM67 77.5H73.7A3 3 0 0 1 75.82 78.38L77.82 80.38A3 3 0 0 1 75.7 85.5H67A3 3 0 0 1 64 82.5V80.5A3 3 0 0 1 67 77.5Z"/></g></g><g class="hcell"><g class="sq"><rect x="104" y="52" width="44" height="44" rx="12"/></g><g class="lt" fill-rule="evenodd"><path d="M116 52H126A22 22 0 0 1 126 96H116A12 12 0 0 1 104 84V64A12 12 0 0 1 116 52ZM118 66H124A8 8 0 0 1 124 82H118Z"/></g></g><g class="hcell"><g class="sq"><rect x="156" y="52" width="44" height="44" rx="12"/></g><g class="lt" fill-rule="evenodd"><path transform="translate(104 -52)" d="M64 104H68V118H80V104H84A12 12 0 0 1 96 116V136A12 12 0 0 1 84 148H80V134H68V148H64A12 12 0 0 1 52 136V116A12 12 0 0 1 64 104Z"/></g></g><g class="hcell"><g class="sq"><circle class="logo-dot" cx="230" cy="74" r="21"/></g><g class="lt" fill-rule="evenodd"><path transform="translate(104 -52)" d="M146.84 133.05A22 22 0 1 0 133.05 146.84A10 10 0 0 1 146.84 133.05ZM117 126A9 9 0 1 0 135 126A9 9 0 1 0 117 126Z"/><circle class="logo-dot" cx="245.5" cy="89.5" r="7"/></g></g></g></svg></a>
+    <nav aria-label="Main">
+      <a href="/#work">Work</a>
+      <a href="/apps/">Apps</a>
+      <a href="/roadmap/" aria-current="page">Roadmap</a>
+      <a href="/#about">About</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero hero-sub wrap">
+      <h1>Roadmap<span class="accent">.</span></h1>
+      <p class="lede">
+        What I’m making now, what’s up next, and what just shipped, across every
+        app. No dates. Ask for a feature or pitch a whole new app at the bottom.
+      </p>
+    </section>
+
+    <!-- Roadmap: edit by hand. Each item has data-app: senko | habits | new.
+         Move items between Now, Next and Later; no dates. -->
+    <section id="roadmap" class="wrap section roadmap" aria-labelledby="roadmap-title">
+      <div class="roadmap-head">
+        <h2 id="roadmap-title" class="visually-hidden">Roadmap</h2>
+        <div class="choices" role="group" aria-label="Show">
+          <label class="choice"><input type="radio" name="app" value="all" checked><span>All</span></label>
+          <label class="choice"><input type="radio" name="app" value="senko"><span>Senko Timer</span></label>
+          <label class="choice"><input type="radio" name="app" value="habits"><span>Habit tracker</span></label>
+          <label class="choice"><input type="radio" name="app" value="new"><span>New apps</span></label>
+        </div>
+      </div>
+      <div class="lanes">
+        <div class="lane">
+          <h3 class="lane-title">Now</h3>
+          <ul class="lane-list">
+            <li data-app="senko"><span class="app-tag">Senko Timer</span><b>2.0 in App Store review</b> It’s built and with Apple. If you still see the ring dial, it’s on its way.</li>
+            <li data-app="habits"><span class="app-tag">Habit tracker</span><b>Getting it ready</b> A new app for keeping a habit going, one you’ll want to open every day. Coming soon.</li>
+          </ul>
+        </div>
+        <div class="lane">
+          <h3 class="lane-title">Next</h3>
+          <ul class="lane-list">
+            <li data-app="senko"><span class="app-tag">Senko Timer</span><b>The next update</b> Being picked from what you ask for. <a href="#ask">Ask for something</a>.</li>
+          </ul>
+        </div>
+        <div class="lane">
+          <h3 class="lane-title">Later</h3>
+          <ul class="lane-list">
+            <li data-app="new"><span class="app-tag">New apps</span><b>Your ideas</b> The apps people pitch most land here first. <a href="#ask">Pitch one</a>.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="wrap section requests roadmap-bottom">
+      <!-- What's new: newest first, each with data-app. Copy the App Store notes in when a version ships. -->
+      <div id="changelog" class="changelog" aria-labelledby="changelog-title">
+        <h2 id="changelog-title">What’s new</h2>
+        <article class="release" data-app="senko">
+          <header>
+            <h3>2.0</h3>
+            <p class="app-tag">Senko Timer</p>
+            <p class="release-date">Rolling out</p>
+          </header>
+          <div>
+            <p>A whole new look.</p>
+            <ul>
+              <li>Pull the stick to set a time. Taller is longer. Then light it and watch it burn down.</li>
+              <li>Seven things to burn, melt or turn: incense, candle, ice pop, cone, coil, match and hourglass. Every timer keeps its own.</li>
+              <li>Seven colours, so you can tell your timers apart from across the room.</li>
+              <li>Five new alarms, each with something to play with when it rings.</li>
+              <li>Finished timers leave stones in a garden that grows over time.</li>
+              <li>Widgets for your saved timers, and a control for Control Center and the Action button.</li>
+              <li>Liked it the way it was? Settings › Look › Quiet brings back the ring dial.</li>
+            </ul>
+          </div>
+        </article>
+        <article class="release" data-app="senko">
+          <header>
+            <h3>1.0</h3>
+            <p class="app-tag">Senko Timer</p>
+            <p class="release-date"><time datetime="2026-12-01">December 1, 2026</time></p>
+          </header>
+          <div>
+            <p>The first release.</p>
+            <ul>
+              <li>A ripple dial to set the time by feel, not by typing numbers.</li>
+              <li>Saved timers you can start in one tap.</li>
+              <li>Steps and repeats, like work and rest, as many rounds as you like.</li>
+              <li>The time left and each step on the Lock Screen and in the Dynamic Island.</li>
+              <li>A layout for every fold: closed, open and propped up like a tent, and for a regular iPhone too.</li>
+            </ul>
+          </div>
+        </article>
+        <p class="lane-empty" id="changelog-empty" hidden>Nothing shipped here yet.</p>
+      </div>
+
+      <aside class="side" aria-label="Ask or pitch">
+        <form class="form panel" id="ask" novalidate>
+          <h2 class="panel-title">Ask or pitch</h2>
+          <fieldset>
+            <legend>For</legend>
+            <div class="choices">
+              <label class="choice"><input type="radio" name="for" value="senko" checked><span>Senko Timer</span></label>
+              <label class="choice"><input type="radio" name="for" value="habits"><span>Habit tracker</span></label>
+              <label class="choice"><input type="radio" name="for" value="new"><span>A new app</span></label>
+            </div>
+          </fieldset>
+          <div>
+            <label class="field" for="title" id="title-label">What should it do?</label>
+            <input class="input" id="title" name="title" type="text" maxlength="90" required autocomplete="off">
+          </div>
+          <div>
+            <label class="field" for="details">Anything else? <span class="optional">Optional</span></label>
+            <textarea id="details" name="details" maxlength="1000" placeholder="When would you use it? What does it replace?"></textarea>
+            <p class="hint">This opens an email to me with it filled in. I read every one.</p>
+          </div>
+          <div class="form-actions">
+            <button class="button" type="submit">Send it</button>
+          </div>
+          <p class="form-message" id="ask-message" role="status" aria-live="polite"></p>
+        </form>
+      </aside>
+    </section>
+  </main>
+
+  <footer class="wrap site-footer">
+    <span class="wordmark small">basic<b>DEFAULT</b> HQ</span>
+    <span class="footer-links"><a href="mailto:hello@basicdefault.com">hello@basicdefault.com</a><span>&copy; 2026. Made with care.</span></span>
+  </footer>
+
+  <script src="/roadmap.js" defer></script>
+</body>
+</html>

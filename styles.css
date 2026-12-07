@@ -1725,3 +1725,29 @@ html.intro-leaving .intro-screen { background: transparent; }
   .release { grid-template-columns: minmax(0, 1fr); gap: var(--space-xs); }
 }
 .lane-list + .lane-empty { margin-top: var(--space-md); }
+
+/* Studio roadmap: filter by app */
+.roadmap-head { margin-bottom: var(--space-lg); }
+.app-tag {
+  display: block;
+  margin-bottom: var(--space-2xs);
+  font-size: var(--text-sm);
+  font-weight: 600;
+  color: var(--color-muted);
+}
+.lane-list li[hidden], .release[hidden], .app-tag[hidden] { display: none; }
+.lane-list li a {
+  color: var(--color-ink);
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+.roadmap-bottom .changelog .release { grid-template-columns: 8rem minmax(0, 1fr); }
+.release .app-tag { margin: var(--space-2xs) 0 0; }
+.panel fieldset { border: 0; margin: 0; padding: 0; }
+@media (max-width: 60rem) {
+  .roadmap-bottom { grid-template-columns: minmax(0, 1fr); }
+  .roadmap-bottom .side { position: static; }
+}
+@media (max-width: 40rem) {
+  .roadmap-bottom .changelog .release { grid-template-columns: minmax(0, 1fr); }
+}
