@@ -4,10 +4,10 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>basicDEFAULT</title>
-  <meta name="description" content="A home for the things Jeff makes: videos, apps and other experiments.">
+  <meta name="description" content="Small, playful apps for everyday moments, starting with Senko Timer.">
   <meta name="theme-color" content="#314DF5">
   <meta property="og:title" content="basicDEFAULT">
-  <meta property="og:description" content="A home for the things Jeff makes: videos, apps and other experiments.">
+  <meta property="og:description" content="Small, playful apps for everyday moments, starting with Senko Timer.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://basicdefault.com/">
   <meta property="og:image" content="https://basicdefault.com/og-image.png">
@@ -33,6 +33,7 @@
     <nav aria-label="Main">
       <a href="#work">Work</a>
       <a href="/apps/">Apps</a>
+      <a href="/ideas/">Ideas</a>
       <a href="#about">About</a>
     </nav>
   </header>
@@ -40,50 +41,70 @@
   <main>
     <section class="hero container" aria-labelledby="hero-title">
       <div class="hero-copy">
-        <h1 id="hero-title">Every product is a set of decisions.</h1>
-        <p class="lead">I&rsquo;m Jeff. Here&rsquo;s where I look at them closely.</p>
+        <h1 id="hero-title">Basic tools. Nothing default about them.</h1>
+        <p class="lead">Small, playful apps for the everyday stuff, like timing the tea or keeping a habit going. Easy on day one, and still a little joy on day one hundred.</p>
         <div class="actions">
           <a class="btn btn--primary" href="https://apps.apple.com/us/app/senko-timer/id6840173814">Get Senko Timer</a>
-          <a class="btn" href="#work">See what I make</a>
+          <a class="btn" href="#work">See the apps</a>
         </div>
       </div>
+      <!--
+        PARKED: the four throwable tiles (styles and play.js are still in place).
+        Bring them back when there are more things to point at: delete
+        .hero-screens below and uncomment this.
       <nav class="map" aria-label="What I make">
-        <a class="tile tile--reviews" href="#reviews"><span class="tile-name">Reviews</span><span class="tile-status">Coming soon</span></a>
-        <a class="tile tile--lifestyle" href="#lifestyle"><span class="tile-name">chows.<wbr>lifestyle</span><span class="tile-status">Coming soon</span></a>
-        <a class="tile tile--trading" href="#trading"><span class="tile-name">Bull &amp; Bear Explains</span><span class="tile-status">Coming soon</span></a>
-        <a class="tile tile--apps" href="/apps/"><span class="tile-name">Apps</span><span class="tile-status">Out now</span></a>
+        (The modifier classes are the logo's four colour slots, not topics.)
+        <a class="tile tile--reviews" href="/apps/#senko-timer"><span class="tile-name">Senko Timer</span><span class="tile-status">Out now</span></a>
+        <a class="tile tile--lifestyle" href="/senko-timer/requests/"><span class="tile-name">Requests</span><span class="tile-status">Shape Senko</span></a>
+        <a class="tile tile--trading" href="/ideas/"><span class="tile-name">Ideas</span><span class="tile-status">Pitch an app</span></a>
+        <a class="tile tile--apps" href="/apps/"><span class="tile-name">Apps</span><span class="tile-status">More soon</span></a>
       </nav>
+      -->
+      <a class="hero-screens" href="/apps/#senko-timer" aria-label="Senko Timer: see the app">
+        <img class="screen screen--left" src="/apps/screens/senko-2-candle.jpg" width="552" height="1200" alt="A candle burning down beside 18:17, on a dark red screen labelled Morning tea">
+        <img class="screen screen--middle" src="/apps/screens/senko-1-stick.jpg" width="552" height="1200" alt="A pink incense stick set to 25 minutes, ready to light">
+        <img class="screen screen--right" src="/apps/screens/senko-4-timers.jpg" width="552" height="1200" alt="Saved timers in bright colours: Morning tea, Deep work, Stretch, Evening sit and Eggs">
+      </a>
     </section>
 
     <section id="work" class="work container" aria-labelledby="work-title">
-      <h2 id="work-title">Four things on the go</h2>
-      <!-- One row per kind of work. When a channel goes live, link its name and change the status. -->
+      <h2 id="work-title">Apps</h2>
       <div class="rows">
-        <article id="reviews" class="row row--reviews">
-          <span class="swatch" aria-hidden="true"></span>
-          <h3>Reviews</h3>
-          <p>My interest in tech products. Reviewed the way a builder would: who each one is for, what changed and why, and who wins or pays for every decision.</p>
-          <p class="row-status">Coming soon</p>
-        </article>
-        <article id="lifestyle" class="row row--lifestyle">
-          <span class="swatch" aria-hidden="true"></span>
-          <h3>chows.lifestyle</h3>
-          <p>My interest in UGC. Short, honest content for lifestyle, tech and travel products I&rsquo;d use myself.</p>
-          <p class="row-status">Coming soon</p>
-        </article>
-        <article id="trading" class="row row--trading">
-          <span class="swatch" aria-hidden="true"></span>
-          <h3>Bull &amp; Bear Explains</h3>
-          <p>I want to understand trading, and the best way I know to learn something is to explain it. So I&rsquo;m making the series I&rsquo;d want to watch.</p>
-          <p class="row-status">Coming soon</p>
-        </article>
         <article id="apps-row" class="row row--apps">
           <span class="swatch" aria-hidden="true"></span>
-          <h3><a href="/apps/">Apps</a></h3>
-          <p>Apps for fun. Little things I wanted to exist, made for me and my friends, starting with Senko Timer.</p>
-          <p class="row-status">Out now</p>
+          <h3><a href="/apps/">Senko Timer</a></h3>
+          <p>A timer you can see from across the room. Pull a stick of incense to set the time, light it, and watch it burn down.</p>
+          <p class="row-status">Version 2.0, out now</p>
+        </article>
+        <article class="row row--apps row--soon">
+          <span class="swatch" aria-hidden="true"></span>
+          <h3>Something for your habits</h3>
+          <p>A habit tracker you’ll actually want to open every day. It’s nearly ready.</p>
+          <p class="row-status">Coming soon</p>
         </article>
       </div>
+    </section>
+
+    <section id="basics" class="basics container" aria-labelledby="basics-title">
+      <h2 id="basics-title">The basics</h2>
+      <ul class="basics-list">
+        <li>
+          <h3>One job, done well.</h3>
+          <p>Each app does one thing, with nothing to set up and no menus to dig through.</p>
+        </li>
+        <li>
+          <h3>Made to be looked at.</h3>
+          <p>Big type, real objects, a proper sound when it’s done. You can read Senko from across the room.</p>
+        </li>
+        <li>
+          <h3>Yours, not ours.</h3>
+          <p>No ads, no accounts, nothing sold. Your timers stay on your phone.</p>
+        </li>
+        <li>
+          <h3>Shaped by the people using it.</h3>
+          <p>Ask for features and <a href="/ideas/">pitch new apps</a>. The most wanted get made.</p>
+        </li>
+      </ul>
     </section>
 
     <section class="now" aria-labelledby="now-title">
@@ -101,8 +122,22 @@
 
     <section id="about" class="about container" aria-labelledby="about-title">
       <h2 id="about-title" class="visually-hidden">About</h2>
-      <p class="about-big">By day I&rsquo;m a product manager in software. That shapes how I look at everything else.</p>
-      <p class="about-small">This site is the default place for what comes out of that curiosity. Some of it is polished, some of it is still being figured out. All of it is made with care.</p>
+      <p class="about-big">Elevating the default experience.</p>
+      <p class="about-small">An independent creative studio, making everyday things fun again.</p>
+    </section>
+
+    <!-- Reviews, chows.lifestyle and Bull & Bear Explains: give them rows again once there's work and numbers to show. -->
+    <section id="content" class="content-later container" aria-labelledby="content-title">
+      <h2 id="content-title">Content</h2>
+      <p>Videos and reviews are in the works. They’ll show up here once there’s enough to share.</p>
+    </section>
+
+    <section id="pitch" class="pitch container" aria-labelledby="pitch-title">
+      <div class="pitch-sheet">
+        <h2 id="pitch-title">What should I build next?</h2>
+        <p>Pitch an app you wish existed, or back one someone else pitched. The ideas people want most are the ones I make next, and the people behind them hear first.</p>
+        <a class="btn btn--primary" href="/ideas/">Pitch an idea</a>
+      </div>
     </section>
   </main>
 
