@@ -8,8 +8,15 @@ Two boards share one sign-in and one script (`/board.js`):
 This folder is their database: two migrations, starting posts, and the
 sign-in email.
 
-Until `board.js` has a real project address and key, the live pages just
-say "Requests open soon".
+Until `board.js` has a real project address and key, both boards run on
+email: the form opens a filled-in email to hello@basicdefault.com, and the
+list on each page comes from its `<script id="planned">` block, which you
+keep up to date by hand. Add `?mode=email` to try that locally.
+
+When you switch to the database, also put the voting wording back on the
+pages: the Ideas lede and step 2, the Senko requests lede, and the home
+page's "What should I build next?" panel (see the commit that added email
+mode for the old text).
 
 ## Go live
 

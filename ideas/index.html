@@ -4,10 +4,10 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Ideas · basicDEFAULT</title>
-  <meta name="description" content="Pitch an app you wish existed, back the ideas you’d use, and build on them together.">
+  <meta name="description" content="Pitch an app you wish existed. The ideas people want most are the ones that get made next.">
   <meta name="theme-color" content="#314DF5">
   <meta property="og:title" content="Ideas · basicDEFAULT">
-  <meta property="og:description" content="Pitch an app you wish existed, back the ideas you’d use, and build on them together.">
+  <meta property="og:description" content="Pitch an app you wish existed. The ideas people want most are the ones that get made next.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://basicdefault.com/ideas/">
   <meta property="og:image" content="https://basicdefault.com/og-image.png">
@@ -39,20 +39,19 @@
       <h1>Ideas<span class="accent">.</span></h1>
       <p class="lede">
         Every app here started as a small itch. What’s yours? Pitch an app you
-        wish existed, back the ones you’d use, and help shape them before
-        they’re made.
+        wish existed. The ideas people want most are the ones I make next.
       </p>
       <ol class="steps">
         <li><b>Pitch it.</b> One line on what it does. Who it’s for if you like.</li>
-        <li><b>Build on it.</b> Back the ideas you’d use, and reply with how you’d use them.</li>
-        <li><b>See it made.</b> I post progress here, and the people behind an idea hear first when it ships.</li>
+        <li><b>I read it.</b> Every one. The ones that keep coming up go on the list below.</li>
+        <li><b>See it made.</b> I post progress here, and the people who pitched it hear first when it ships.</li>
       </ol>
     </section>
 
     <section id="board" class="wrap section requests" data-board="ideas" aria-labelledby="board-title">
       <div class="board">
         <div class="board-head">
-          <h2 id="board-title">Pitched</h2>
+          <h2 id="board-title">On the list</h2>
           <div class="choices" role="group" aria-label="Sort">
             <label class="choice"><input type="radio" name="sort" value="votes" checked><span>Most votes</span></label>
             <label class="choice"><input type="radio" name="sort" value="new"><span>Newest</span></label>
@@ -107,7 +106,7 @@
           <div>
             <label class="field" for="details">Anything else? <span class="optional">Optional</span></label>
             <textarea id="details" name="details" maxlength="1000" placeholder="Who’s it for? When would you reach for it?"></textarea>
-            <p class="hint">Ideas show up for everyone once I’ve read them, usually within a couple of days. Please leave out anything personal.</p>
+            <p class="hint" id="ask-hint">Ideas show up for everyone once I’ve read them, usually within a couple of days. Please leave out anything personal.</p>
           </div>
           <div class="form-actions">
             <button class="button" type="submit">Pitch it</button>
@@ -129,6 +128,13 @@
     <span class="footer-links"><a href="mailto:hello@basicdefault.com">hello@basicdefault.com</a><span>&copy; 2026. Made with care.</span></span>
   </footer>
 
+  <!-- While the boards run on email, this is the list on the page. Keep it current by hand.
+       status: considering ("Thinking about it") | planned ("Making it") | shipped ("Made it"). -->
+  <script type="application/json" id="planned">
+  [
+    { "title": "A habit tracker", "details": "One you’ll actually want to open every day. It’s nearly ready.", "status": "planned" }
+  ]
+  </script>
   <script src="/board.js" defer></script>
 </body>
 </html>

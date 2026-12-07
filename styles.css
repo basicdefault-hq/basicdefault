@@ -1630,3 +1630,97 @@ html.intro-leaving .intro-screen { background: transparent; }
 .about-small {
   font-size: var(--text-lead);
 }
+
+/* Boards on email: no votes, replies or sorting until the database is connected */
+.board--email .vote,
+.board--email .talk,
+.board--email .board-head .choices {
+  display: none;
+}
+.board--email .req {
+  grid-template-columns: minmax(0, 1fr);
+}
+
+/* Senko roadmap: Now / Next / Later, then What's new */
+.lanes {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--space-lg);
+}
+.lane {
+  padding: var(--space-lg);
+  border-radius: var(--radius-card);
+  background: var(--color-paper-2);
+}
+.lane:first-child {
+  box-shadow: inset 0 0 0 2px var(--color-accent);
+}
+.lane-title {
+  margin-bottom: var(--space-md);
+  font-size: var(--text-title);
+}
+.lane-list {
+  display: grid;
+  gap: var(--space-md);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.lane-list li {
+  color: var(--color-ink-2);
+  text-wrap: pretty;
+}
+.lane-list b {
+  display: block;
+  margin-bottom: var(--space-2xs);
+  font-weight: 700;
+  color: var(--color-ink);
+}
+.lane-empty {
+  color: var(--color-muted);
+}
+.lane-empty a {
+  color: var(--color-ink);
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+
+.changelog h2 {
+  font-size: var(--text-section);
+  margin-bottom: var(--space-xl);
+}
+.release {
+  display: grid;
+  grid-template-columns: 10rem minmax(0, 1fr);
+  gap: var(--space-md) var(--space-2xl);
+  max-width: 60rem;
+  padding-block: var(--space-xl);
+  border-top: 1px solid var(--color-rule);
+}
+.release h3 {
+  font-size: var(--text-2xl);
+}
+.release-date {
+  margin-top: var(--space-2xs);
+  font-size: var(--text-sm);
+  color: var(--color-muted);
+}
+.release p {
+  color: var(--color-ink);
+}
+.release ul {
+  display: grid;
+  gap: var(--space-xs);
+  margin: var(--space-sm) 0 0;
+  padding-left: 1.2rem;
+  color: var(--color-ink-2);
+}
+.release li {
+  text-wrap: pretty;
+}
+@media (max-width: 60rem) {
+  .lanes { grid-template-columns: minmax(0, 1fr); }
+}
+@media (max-width: 40rem) {
+  .release { grid-template-columns: minmax(0, 1fr); gap: var(--space-xs); }
+}

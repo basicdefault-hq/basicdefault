@@ -10,6 +10,11 @@
     ? { url: "http://127.0.0.1:55321", key: "sb_publishable_ACJWlzQHlZjBrEguHvfOxg_3BJgxAaH" }
     : { url: "https://YOUR-PROJECT-REF.supabase.co", key: "YOUR-PUBLISHABLE-KEY" };
   var READY = CONFIG.url.indexOf("YOUR-") === -1;
+  // Until the database is connected, the boards run on email: the form opens a
+  // filled-in email, and the list comes from the page's #planned block.
+  // Add ?mode=email to try this locally.
+  var EMAIL = !READY || /[?&]mode=email\b/.test(location.search);
+  var INBOX = "hello@basicdefault.com";
   var STORE = "senko-requests-session";  // one sign-in for both boards
   var BOARD = document.getElementById("board").dataset.board || "senko";
   var TEXT = {
@@ -20,6 +25,7 @@
       vote: "Vote for ",
       unvote: "Remove your vote for ",
       posted: "Thanks. It’s at the top of the list for you now, and everyone sees it once I’ve read it.",
+      subject: "Senko Timer feature request: ",
       signInToVote: "Sign in to vote. It takes a minute."
     },
     ideas: {
@@ -29,6 +35,7 @@
       vote: "I’d use this: ",
       unvote: "Take back I’d use this: ",
       posted: "Thanks for the pitch. You can see it now, and everyone else will once I’ve read it.",
+      subject: "App idea: ",
       signInToVote: "Sign in to back an idea. It takes a minute."
     }
   }[BOARD];
@@ -327,6 +334,14 @@
     var msg = $("ask-message");
     var title = els.title.value.trim();
     if (title.length < 4) { msg.textContent = "Give it a short title first."; return; }
+    if (EMAIL) {
+      var body = els.details.value.trim();
+      window.location.href = "mailto:" + INBOX +
+        "?subject=" + encodeURIComponent(TEXT.subject + title) +
+        (body ? "&body=" + encodeURIComponent(body) : "");
+      msg.textContent = "Your email app should open with this filled in. If it doesn’t, write to " + INBOX + ".";
+      return;
+    }
     busy(els.ask, true);
     rpc("submit_request", { p_title: title, p_details: els.details.value.trim(), p_board: BOARD })
       .then(function () {
@@ -517,8 +532,21 @@
 
   // ---------- start ----------
 
-  if (!READY) {
-    els.status.textContent = "Requests open soon. Until then, write to hello@basicdefault.com.";
+  if (EMAIL) {
+    document.getElementById("board").classList.add("board--email");
+    try {
+      requests = JSON.parse(($("planned") || {}).textContent || "[]").map(function (r, i) {
+        return {
+          id: -(i + 1), title: r.title, details: r.details || "", status: r.status || "considering",
+          shipped_in: r.shipped_in || null, votes: 0, voted: false, mine: false, comments: 0,
+          created_at: new Date(Date.now() - i * 1000).toISOString()
+        };
+      });
+    } catch (e) { requests = []; }
+    render(true);
+    els.ask.hidden = false;
+    var hint = $("ask-hint");
+    if (hint) hint.textContent = "This opens an email to me with your " + (BOARD === "ideas" ? "idea" : "request") + " filled in. I read every one.";
     return;
   }
 
