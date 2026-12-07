@@ -1724,3 +1724,4 @@ html.intro-leaving .intro-screen { background: transparent; }
 @media (max-width: 40rem) {
   .release { grid-template-columns: minmax(0, 1fr); gap: var(--space-xs); }
 }
+.lane-list + .lane-empty { margin-top: var(--space-md); }
